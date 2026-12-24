@@ -28,7 +28,6 @@ The codebase is organized into three separated layers while remaining a single b
 WAITWISE/
 ├── frontend/                  # UI layer (React, TypeScript, Tailwind CSS)
 │   ├── index.html
-│   ├── public/                # SPA fallback configs (_redirects, 200.html)
 │   └── src/
 │       ├── components/        # common/, nurse/, patient/ UI components
 │       ├── context/           # QueueContext state & cross-tab sync
@@ -49,8 +48,6 @@ WAITWISE/
 │   ├── storageService.ts      # Browser Web Storage repository adapter
 │   └── types/
 │       └── queue.ts           # Data models & TypeScript interfaces
-├── netlify.toml
-├── vercel.json
 ├── package.json
 ├── tsconfig.json
 ├── tailwind.config.js
@@ -95,7 +92,3 @@ npm run preview
 | `/nurse/requests` | Reschedule requests review |
 | `/nurse/history` | Completed consultation history & duration stats |
 | `/track/:trackingId` | Mobile patient remote tracking pass |
-
-## Deployment
-
-Includes SPA fallback configurations for both **Netlify** (`netlify.toml`, `public/_redirects`) and **Vercel** (`vercel.json`).
