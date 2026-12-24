@@ -20,6 +20,44 @@ An explainable waiting-time estimation and dynamic patient queue orchestration s
   - Interactive **"I'm Coming"** confirmation and **"I Cannot Attend"** reschedule request modal
   - Self-contained URL-safe tracking IDs (non-sensitive metadata only) so QR links work across devices without a backend
 
+## Project Structure
+
+The codebase is organized into three separated layers while remaining a single browser-based Vite application (no separate backend server or external database required):
+
+```text
+WAITWISE/
+├── frontend/                  # UI layer (React, TypeScript, Tailwind CSS)
+│   ├── index.html
+│   ├── public/                # SPA fallback configs (_redirects, 200.html)
+│   └── src/
+│       ├── components/        # common/, nurse/, patient/ UI components
+│       ├── context/           # QueueContext state & cross-tab sync
+│       ├── pages/             # Home, Nurse Station, Patient Tracking pages
+│       ├── utils/             # Display/formatting helpers (formatters.ts)
+│       ├── App.tsx
+│       ├── index.css
+│       └── main.tsx
+├── backend/                   # Domain & business logic layer (TypeScript modules)
+│   ├── services/
+│   │   ├── alertService.ts        # Progressive alert stages
+│   │   ├── predictionService.ts   # Waiting-time range & confidence math
+│   │   ├── queueService.ts        # Token, grace period & queue orchestration
+│   │   └── rescheduleService.ts   # Reschedule requests & approvals
+│   └── utils/
+│       └── idGenerator.ts         # Token & self-contained tracking ID helpers
+├── database/                  # Data schema & persistence layer (localStorage)
+│   ├── storageService.ts      # Browser Web Storage repository adapter
+│   └── types/
+│       └── queue.ts           # Data models & TypeScript interfaces
+├── netlify.toml
+├── vercel.json
+├── package.json
+├── tsconfig.json
+├── tailwind.config.js
+├── postcss.config.js
+└── vite.config.ts
+```
+
 ## Tech Stack
 
 - React 18 & TypeScript

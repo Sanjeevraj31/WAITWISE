@@ -6,7 +6,7 @@ import { NurseSidebar } from '../../components/nurse/NurseSidebar';
 import { NurseHeader } from '../../components/nurse/NurseHeader';
 import { Card } from '../../components/common/Card';
 import { Button } from '../../components/common/Button';
-import { Patient } from '../../types/queue';
+import { Patient } from '../../../../database/types/queue';
 import { maskPhone } from '../../utils/formatters';
 import {
   UserPlus,

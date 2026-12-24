@@ -1,5 +1,5 @@
 import React from 'react';
-import { PatientStatus } from '../../types/queue';
+import { PatientStatus } from '../../../../database/types/queue';
 
 interface StatusBadgeProps {
   status: PatientStatus;

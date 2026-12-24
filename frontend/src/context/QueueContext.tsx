@@ -12,13 +12,13 @@ import {
   QueueEvent,
   RescheduleRequest,
   QueueConfiguration,
-} from '../types/queue';
-import { storageService, DEFAULT_CONFIG } from '../services/storageService';
-import { queueService } from '../services/queueService';
-import { rescheduleService } from '../services/rescheduleService';
-import { predictionService } from '../services/predictionService';
-import { alertService } from '../services/alertService';
-import { decodeTrackingPayload } from '../utils/idGenerator';
+} from '../../../database/types/queue';
+import { storageService, DEFAULT_CONFIG } from '../../../database/storageService';
+import { queueService } from '../../../backend/services/queueService';
+import { rescheduleService } from '../../../backend/services/rescheduleService';
+import { predictionService } from '../../../backend/services/predictionService';
+import { alertService } from '../../../backend/services/alertService';
+import { decodeTrackingPayload } from '../../../backend/utils/idGenerator';
 
 export interface ToastNotification {
   id: string;

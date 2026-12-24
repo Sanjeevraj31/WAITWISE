@@ -4,8 +4,8 @@ import {
   QueueEvent,
   RescheduleRequest,
   QueueConfiguration,
-} from '../types/queue';
-import { generateId } from '../utils/idGenerator';
+} from './types/queue';
+import { generateId } from '../backend/utils/idGenerator';
 
 const STORAGE_KEYS = {
   PATIENTS: 'waitwise_patients_v1',

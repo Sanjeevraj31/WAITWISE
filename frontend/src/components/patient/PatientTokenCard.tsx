@@ -1,5 +1,5 @@
 import React from 'react';
-import { Patient, QueueConfiguration } from '../../types/queue';
+import { Patient, QueueConfiguration } from '../../../../database/types/queue';
 import { StatusBadge } from '../common/StatusBadge';
 import { CountdownTimer } from '../common/CountdownTimer';
 import {

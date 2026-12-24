@@ -1,6 +1,6 @@
 import React from 'react';
-import { Patient } from '../../types/queue';
-import { alertService } from '../../services/alertService';
+import { Patient } from '../../../../database/types/queue';
+import { alertService } from '../../../../backend/services/alertService';
 import { Button } from '../common/Button';
 import {
   Bell,

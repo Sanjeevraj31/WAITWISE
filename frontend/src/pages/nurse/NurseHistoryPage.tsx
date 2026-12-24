@@ -5,7 +5,7 @@ import { NurseHeader } from '../../components/nurse/NurseHeader';
 import { StatusBadge } from '../../components/common/StatusBadge';
 import { Card } from '../../components/common/Card';
 import { formatDateTime } from '../../utils/formatters';
-import { predictionService } from '../../services/predictionService';
+import { predictionService } from '../../../../backend/services/predictionService';
 import {
   History,
   CheckCircle2,

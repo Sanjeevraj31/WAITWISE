@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Modal } from '../common/Modal';
 import { Button } from '../common/Button';
-import { Patient } from '../../types/queue';
+import { Patient } from '../../../../database/types/queue';
 import { useQueue } from '../../context/QueueContext';
 import { Calendar, Check } from 'lucide-react';
 

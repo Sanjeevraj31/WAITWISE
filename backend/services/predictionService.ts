@@ -1,4 +1,4 @@
-import { Consultation, ConfidenceLevel, PredictionResult } from '../types/queue';
+import { Consultation, ConfidenceLevel, PredictionResult } from '../../database/types/queue';
 
 // Reasonable clinic fallback values when < 3 completed consultations exist
 const FALLBACK_MEAN = 8.0;

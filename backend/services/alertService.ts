@@ -1,4 +1,4 @@
-import { AlertStage, PatientStatus } from '../types/queue';
+import { AlertStage, PatientStatus } from '../../database/types/queue';
 
 export interface AlertInfo {
   stage: AlertStage;

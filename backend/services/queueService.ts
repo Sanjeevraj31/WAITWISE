@@ -3,14 +3,14 @@ import {
   PatientStatus,
   Consultation,
   QueueConfiguration,
-} from '../types/queue';
+} from '../../database/types/queue';
 import {
   generateId,
   generateTrackingId,
   formatTokenNumber,
   parseTokenNumber,
 } from '../utils/idGenerator';
-import { storageService } from './storageService';
+import { storageService } from '../../database/storageService';
 import { predictionService } from './predictionService';
 import { alertService } from './alertService';
 

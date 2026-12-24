@@ -1,6 +1,6 @@
-import { RescheduleRequest, Patient } from '../types/queue';
+import { RescheduleRequest, Patient } from '../../database/types/queue';
 import { generateId, formatTokenNumber } from '../utils/idGenerator';
-import { storageService } from './storageService';
+import { storageService } from '../../database/storageService';
 
 export const rescheduleService = {
   /**

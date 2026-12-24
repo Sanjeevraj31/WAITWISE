@@ -1,6 +1,6 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Patient } from '../../types/queue';
+import { Patient } from '../../../../database/types/queue';
 import { StatusBadge } from '../common/StatusBadge';
 import { Button } from '../common/Button';
 import { CountdownTimer } from '../common/CountdownTimer';
